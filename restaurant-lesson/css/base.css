@@ -1,0 +1,74 @@
+@font-face {
+  font-family: 'Jakarta';
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('../assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Jakarta';
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('../assets/fonts/plus-jakarta-sans-latin-ext-wght-normal.woff2') format('woff2');
+  unicode-range: U+0100-024F, U+1E00-1EFF;
+}
+
+:root {
+  --primary: #4f46e5;
+  --blue: #0754d0;
+  --orange: #ea580c;
+  --ink: #0f172a;
+  --muted: #64748b;
+  --line: #e2e8f0;
+  --white: #fff;
+  --ok: #1d7a43;
+  --bad: #b3261e;
+  --radius: 10px;
+  --title: clamp(1.75rem, 1.2rem + 2vw, 2.75rem);
+}
+
+* {
+  box-sizing: border-box;
+}
+[hidden] {
+  display: none !important;
+}
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--white);
+  font:
+    400 1rem/1.5 'Jakarta',
+    system-ui,
+    sans-serif;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0 0 0.6em;
+}
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+}
+a {
+  color: var(--primary);
+}
+:focus-visible {
+  outline: 3px solid #f2a900;
+  outline-offset: 2px;
+}

@@ -1,0 +1,101 @@
+/* Tablet and mobile */
+@container (max-width: 700px) {
+  .split,
+  .split.even {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .split > .video {
+    position: static;
+    order: -1;
+  }
+  .video.vertical {
+    width: min(70%, 260px);
+  }
+}
+@media (max-width: 1180px) {
+  .brand-name,
+  .school {
+    display: none;
+  }
+}
+@media (max-width: 960px) {
+  .sidebar {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    z-index: 6;
+    width: min(320px, 90%);
+    box-shadow: 0 0 40px #0f172a40;
+  }
+}
+@media (max-width: 560px) {
+  .topbar {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.35rem;
+    padding: 0 0.6rem;
+    height: 60px;
+  }
+  .logo {
+    display: none;
+  }
+  .pager {
+    gap: 0.35rem;
+  }
+  .nav-btn {
+    padding: 0 0.75rem;
+  }
+  #prev span {
+    display: none;
+  }
+  .pager output {
+    min-width: 66px;
+  }
+  .titlebar {
+    padding: 0.5rem 1rem 0.4rem;
+  }
+  .crumbs {
+    display: none;
+  }
+  .promo,
+  .schools,
+  .summary {
+    padding: 1.1rem;
+  }
+  .schools-icon {
+    display: none;
+  }
+  .targets.pairs .target {
+    grid-template-columns: 1fr;
+    gap: 0.3rem;
+  }
+  .targets.pairs h3 {
+    order: 0;
+  }
+  .card {
+    max-width: 100%;
+  }
+  .card,
+  .option {
+    overflow-wrap: anywhere;
+  }
+}
+@media (max-height: 500px) {
+  .topbar {
+    height: 50px;
+  }
+  .titlebar,
+  .prompt {
+    display: none;
+  }
+}
+.focus .titlebar,
+:fullscreen .titlebar {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
